@@ -37,19 +37,18 @@ const Navbar = () => {
     </div>
 
     {/* Navbar */}
-      <nav className={`f-full fixed px-5 lg:px-8 xl:px-[8%] py-4 flex items-center justify-between z-50 
-        ${isScroll ? 'bg-white bg-opacity-50 shadow-sm backdrop-blur-lg' : ''}`}>
+      <nav className={`w-full fixed px-5 lg:px-8 xl:px-[8%] py-4 flex items-center justify-between z-50 
+        ${isScroll ? 'bg-white bg-opacity-50 backdrop-blur-lg shadow-sm' : ''}`}>
         <a href="#top">
             <Image src ={assets.logo} alt='The portfolio logo' className='w-28
             cursor-pointer mr-14'/>
         </a>
 
         {/* Desktop Menu */}
-        <ul className='hidden md:flex items-center gap-6 lg:gap-8 rounded-full 
-        px-12 py-3 bg-white shadow-sm bg-opacity-50'>
+        <ul className={`hidden md:flex items-center gap-6 lg:gap-8 rounded-full px-12 py-3 
+            ${isScroll ? '' : 'bg-white shadow-sm bg-opacity-50'}`}>
             <li><a className='font-ovo' href="#top">Home</a></li>
             <li><a className='font-ovo' href="#about">About Me</a></li>
-            <li><a className='font-ovo' href="#services">Services</a></li>
             <li><a className='font-ovo' href="#work">My Work</a></li>
             <li><a className='font-ovo' href="#contact">Contact Me</a></li>
         </ul>
@@ -57,10 +56,7 @@ const Navbar = () => {
         {/* Mobile Navbar */}
         <div className='flex items-center gap-6'>
 
-            {/* Dark Mode Toggle Button */}
-            <button type='button' className='p-2 cursor-pointer'>
-                <Image src={assets.moon_icon} alt='Toggle dark mode' className='w-6'/>
-            </button>
+            
 
             {/* Contact Button */}
             <a href="#contact" className='hidden lg:flex items-center gap-3 px-10
@@ -85,7 +81,6 @@ const Navbar = () => {
             {/* Mobile Menu Links */}
             <li><a className='font-ovo' onClick={closeMenu} href="#top">Home</a></li>
             <li><a className='font-ovo' onClick={closeMenu} href="#about">About Me</a></li>
-            <li><a className='font-ovo' onClick={closeMenu} href="#services">Services</a></li>
             <li><a className='font-ovo' onClick={closeMenu} href="#work">My Work</a></li>
             <li><a className='font-ovo' onClick={closeMenu} href="#contact">Contact Me</a></li>
         </ul>
