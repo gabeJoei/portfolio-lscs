@@ -4,9 +4,9 @@ import React from 'react'
 
 const About = () => {
   return (
-    <div className='w-full px-[12%] py-10 scroll-mt-20' id='about'>
+    <div className='w-full px-[12%] py-10 scroll-mt-20 pt-30' id='about'>
         <h4 className='text-center mb-2 text-lg font-ovo'>Introduction</h4>
-        <h2 className='text-center text-5l font-ovo'>About Me</h2>
+        <h2 className='text-center text-5xl font-ovo'>About Me</h2>
 
         <div className='flex w-full flex-col lg:flex-row items-center
         gap-20 my-20'>
@@ -15,10 +15,9 @@ const About = () => {
                 className='w-full rounded-3xl'/>
             </div>
             <div className='flex-1 '>
-                <p className='mb-10 max-w-2xl font-ovo'> Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
-                    Obcaecati natus earum ipsa vitae cum facere quaerat dolorum 
-                    fuga laudantium animi, doloribus inventore assumenda expedita, 
-                    officiis incidunt maxime recusandae? Accusantium, perferendis?
+                <p className='mb-10 max-w-2xl font-ovo'>
+                    I'm a computer science student passionate about creating anything tech. 
+                    I'm driven by continuous learning, and collaborating with teams to deliver impactful tech solutions :D
                 </p>
                 
                 <ul className='grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-2xl'>

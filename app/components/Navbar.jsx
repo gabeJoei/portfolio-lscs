@@ -49,7 +49,6 @@ const Navbar = () => {
             ${isScroll ? '' : 'bg-white shadow-sm bg-opacity-50'}`}>
             <li><a className='font-ovo' href="#top">Home</a></li>
             <li><a className='font-ovo' href="#about">About Me</a></li>
-            <li><a className='font-ovo' href="#work">My Work</a></li>
             <li><a className='font-ovo' href="#contact">Contact Me</a></li>
         </ul>
 
@@ -81,7 +80,6 @@ const Navbar = () => {
             {/* Mobile Menu Links */}
             <li><a className='font-ovo' onClick={closeMenu} href="#top">Home</a></li>
             <li><a className='font-ovo' onClick={closeMenu} href="#about">About Me</a></li>
-            <li><a className='font-ovo' onClick={closeMenu} href="#work">My Work</a></li>
             <li><a className='font-ovo' onClick={closeMenu} href="#contact">Contact Me</a></li>
         </ul>
       </nav>

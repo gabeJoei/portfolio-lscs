@@ -5,7 +5,7 @@ import React from 'react';
 const Header = () => {
   return (
     <div className='w-11/12 max-w-3xl text-center mx-auto h-screen flex flex-col
-        items-center justify-center gap-4' id='top'>
+        items-center justify-center gap-4 pt-30' id='top'>
       <div>
         <Image src={assets.profile_img} alt='' 
         className='rounded-full w-32' loading="eager"/>
@@ -21,10 +21,7 @@ const Header = () => {
         Aspiring embedded systems engineer studying at DLSU
       </h1>
       <p className='max-w-2xl mx-auto font-ovo'>
-        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
-        Nesciunt temporibus at voluptate sed dicta veniam voluptas 
-        reiciendis dolorum cum magnam aperiam porro mollitia, 
-        vitae eveniet commodi enim aliquid nemo delectus?
+        I am passionate about creating innovative solutions and exploring the world of embedded systems and computer science.
       </p>
 
       <div className='flex flex-col sm:flex-row items-center gap-4 mt-4'>
@@ -33,7 +30,7 @@ const Header = () => {
             <Image src={assets.right_arrow_white} alt='' className='w-4' loading="eager"/>
         </a>
 
-        <a href="#sample-resume.pdf" download 
+        <a href="/resume.pdf" download
             className='px-10 py-3 border rounded-full border-gray-500 
             flex items-center gap-2'> my resume 
             <Image src={assets.download_icon} alt='' className='w-4' loading="eager"/>

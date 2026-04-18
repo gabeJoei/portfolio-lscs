@@ -21,7 +21,7 @@ const Contact = () => {
     };
   
     return (
-    <div id='contact' className='w-full px-[12%] py-10 scroll-mt-20 bg-[url("/assets/footer-bg-color.png")] bg-no-repeat bg-center bg-[length:90%_auto]'>
+    <div id='contact' className='w-full px-[12%] py-10 scroll-mt-20 bg-[url("../assets/public/footer-bg-color.png")] bg-no-repeat bg-center bg-[length:90%_auto]'>
       <h4 className='text-center mb-2 text-lg font-ovo'>
             Connect with me
         </h4>
