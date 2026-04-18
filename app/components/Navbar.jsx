@@ -2,10 +2,12 @@
 
 import { assets } from '@/assets/assets';
 import Image from 'next/image';
-import React, { useRef } from 'react';
+import React, { useRef, useEffect } from 'react';
 
 const Navbar = () => {
   
+    const [isScroll, setIsScroll] = React.useState(false);
+
     {/* Mobile Menu Reference*/}
     const sideMenuRef = useRef();
 
@@ -17,6 +19,16 @@ const Navbar = () => {
         sideMenuRef.current.style.transform = "translateX(16rem)";
     }
 
+    useEffect(() => {
+        window.addEventListener('scroll', ()=>{
+            if (scrollY > 50) {
+                setIsScroll(true);
+            } else {
+                setIsScroll(false);
+            }
+        })
+    }, [])
+
     return (
     <>
     {/* Background Image for Navbar */}
@@ -25,7 +37,8 @@ const Navbar = () => {
     </div>
 
     {/* Navbar */}
-      <nav className={`font-ovo w-full fixed px-5 lg:px-8 xl:px-[8%] py-4 flex items-center justify-between z-50`}>
+      <nav className={`f-full fixed px-5 lg:px-8 xl:px-[8%] py-4 flex items-center justify-between z-50 
+        ${isScroll ? 'bg-white bg-opacity-50 shadow-sm backdrop-blur-lg' : ''}`}>
         <a href="#top">
             <Image src ={assets.logo} alt='The portfolio logo' className='w-28
             cursor-pointer mr-14'/>
